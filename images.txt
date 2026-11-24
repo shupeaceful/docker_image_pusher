@@ -1,1 +1,1 @@
-queryforge/postgres-pgvector-jieba:16
+pgvector/pgvector:pg17
