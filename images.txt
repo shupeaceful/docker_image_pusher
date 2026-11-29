@@ -1,1 +1,1 @@
-pgvector/pgvector:pg17
+ghcr.io/tencent/loopforge:0.4.3
